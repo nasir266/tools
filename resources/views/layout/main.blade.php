@@ -1,0 +1,5 @@
+@include('layout.page-head')
+@include('layout.navbar')
+@yield('main-content')
+@include('layout.footer')
+@include('layout.script')
